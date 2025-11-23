@@ -1,0 +1,51 @@
+/*estilos.css*/
+
+/*estilo base para el cuerpo de la pagina*/
+body {
+    font-family: arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/*contenedor para centrar los botones*/
+.contenedor-principal {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/*estilo para los enlaces/botones de ejercicio*/
+.boton-ejercicio {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 1.2em;
+    font-weight: bold;
+    text-decoration: none; /*elimina el subrayado de los enlaces*/
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+/*colores especificos para cada ejercicio*/
+.ejercicio-1 {
+    background-color: #B00EB0; /*magenta*/
+}
+
+.ejercicio-2 {
+    background-color: #8BC820; /*verde lima*/
+}
+
+/*efecto hover*/
+.boton-ejercicio:hover {
+    transform: scale(1.05);
+}
